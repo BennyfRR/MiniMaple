@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MiniMaple</title>
+    <meta charset="UTF-8"/>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .input-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        .result {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            background-color: #f9f9f9;
+            min-height: 20px;
+        }
+        .error {
+            color: red;
+            border-color: red;
+            background-color: #ffe6e6;
+        }
+    </style>
+</head>
+
+<body>
+<h1>MiniMaple - Symbolic Differentiation</h1>
+<div class="input-group">
+    <label for="expression">Expression:</label>
+    <input type="text" id="expression" placeholder="e.g., 4*x^3 - x^2" value="4*x^3 - x^2">
+    
+    <label for="variable">Variable to differentiate by:</label>
+    <input type="text" id="variable" placeholder="e.g., x" value="x" maxlength="1">
+    
+    <button id="differentiateButton">
+        Differentiate
+    </button>
+</div>
+
+<div id="result" class="result">
+    Result will appear here...
+</div>
+
+<script src="src/miniMaple.js"></script>
+</body>
+</html>

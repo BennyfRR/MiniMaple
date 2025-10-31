@@ -1,0 +1,17 @@
+{
+  "name": "minimaple",
+  "version": "1.0.0",
+  "description": "Symbolic differentiation tool",
+  "main": "src/miniMaple.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest --coverage",
+    "test:watch": "jest --coverage --watch"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}
